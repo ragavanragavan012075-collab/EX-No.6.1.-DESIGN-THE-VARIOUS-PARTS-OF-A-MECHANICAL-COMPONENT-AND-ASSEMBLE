@@ -1,4 +1,3 @@
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/b4a7fd6c-1a7a-4605-b6aa-d0f48abb450d" /># EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
 ## DATE:
 
